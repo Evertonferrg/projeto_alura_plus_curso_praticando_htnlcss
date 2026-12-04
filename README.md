@@ -4,6 +4,7 @@ Projeto desenvolvido durante os estudos de HTML5 e CSS3, com o objetivo de prati
 
 O Alura Plus apresenta uma página promocional do Combo+, serviço que reúne as plataformas Alura+ e Alura Língua em uma única assinatura.
 
+![Preview do projeto Alura Plus](https://github.com/Evertonferrg/projeto_alura_plus_curso_praticando_htnlcss/blob/main/img/imgem_capa.png)
 
 
 🚀 Sobre o projeto
@@ -33,7 +34,7 @@ Google Fonts: utilização da fonte Inter.
 Variáveis CSS: padronização das cores do projeto.
 
 📂 Estrutura do projeto
-
+```
 Alura-Plus/
 │
 ├── index.html
@@ -49,7 +50,7 @@ Alura-Plus/
     ├── computador.png
     ├── celular.png
     └── Logo.png
-
+```
 💻 Como executar o projeto
 
 Faça o download ou clone este repositório.
