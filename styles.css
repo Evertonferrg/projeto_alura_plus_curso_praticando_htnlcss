@@ -154,3 +154,15 @@ body{
     background-color: var(--botao-azul-efeito);
     color: var(--cor-de-fundo);
 }
+/* Efeito de destaque nas imagens */
+.container__imagem,
+.secundario__imagem,
+.dispositivos__lista img {
+    transition: transform 0.3s ease;
+}
+
+.container__imagem:hover,
+.secundario__imagem:hover,
+.dispositivos__lista img:hover {
+    transform: scale(1.08);
+}
