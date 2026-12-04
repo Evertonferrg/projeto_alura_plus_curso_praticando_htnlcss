@@ -1,4 +1,4 @@
-🎓 Alura Plus — Combo+
+# 🎓 Alura Plus — Combo+
 
 Projeto desenvolvido durante os estudos de HTML5 e CSS3, com o objetivo de praticar a criação de páginas web, estruturação de conteúdo e estilização de interfaces.
 
